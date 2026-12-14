@@ -71,3 +71,5 @@ Settings are stored per user on your PC. Per-screen options are tied to the moni
 ## License
 
 Add a license of your choice (for example MIT) before publishing.
+<img width="1621" height="135" alt="image" src="https://github.com/user-attachments/assets/cfec997e-ac1d-4597-ae24-f3597a1f869d" />
+
